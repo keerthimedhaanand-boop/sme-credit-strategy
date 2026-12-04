@@ -1,0 +1,78 @@
+{
+  "segment_totals": {
+    "Small business": {
+      "n": 4266,
+      "loss": 0.1369,
+      "apr": 0.1455,
+      "ret": 5.0904
+    },
+    "Consumer": {
+      "n": 243113,
+      "loss": 0.0629,
+      "apr": 0.1278,
+      "ret": 10.2515
+    }
+  },
+  "sme_apr_uplift_pts": {
+    "A": 3.66,
+    "B": 4.71,
+    "C": 2.41,
+    "D": 3.47,
+    "E": 5.57,
+    "F": 1.04,
+    "G": 6.42
+  },
+  "backtest_forecast_from_month12_to_month36": {
+    "all history (2009-11)": {
+      "MAPE": 0.1413,
+      "bias": -0.1413
+    },
+    "recent only (2011)": {
+      "MAPE": 0.0485,
+      "bias": 0.0189
+    }
+  },
+  "live_forecast": {
+    "2015-Q1": {
+      "months_observed": 30,
+      "defaulted_so_far": 0.1254,
+      "forecast_36m": 0.1355
+    },
+    "2015-Q2": {
+      "months_observed": 27,
+      "defaulted_so_far": 0.1213,
+      "forecast_36m": 0.1419
+    },
+    "2015-Q3": {
+      "months_observed": 24,
+      "defaulted_so_far": 0.1018,
+      "forecast_36m": 0.1319
+    },
+    "2015-Q4": {
+      "months_observed": 21,
+      "defaulted_so_far": 0.0899,
+      "forecast_36m": 0.1338
+    },
+    "2016-Q1": {
+      "months_observed": 18,
+      "defaulted_so_far": 0.0807,
+      "forecast_36m": 0.1419
+    },
+    "2016-Q2": {
+      "months_observed": 15,
+      "defaulted_so_far": 0.0708,
+      "forecast_36m": 0.1557
+    },
+    "2016-Q3": {
+      "months_observed": 12,
+      "defaulted_so_far": 0.0538,
+      "forecast_36m": 0.1589
+    },
+    "2016-Q4": {
+      "months_observed": 9,
+      "defaulted_so_far": 0.0291,
+      "forecast_36m": 0.1314
+    }
+  },
+  "benchmark_2013_2014_actual_36m": 0.1219
+}
